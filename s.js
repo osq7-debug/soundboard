@@ -9,7 +9,8 @@ const aaniKolmaNappi = document.getElementById("aaniKolmaNappi");
 
 const kaikkiAanet = [ekaAudio, tokaAudio, kolmasAudio];
 const volyymi = document.getElementById("volyymi"); 
-
+const alue = document.getElementById("alue");
+const nappi = document.getElementById("karkaava");
 
 function soitaAani(valittuAudio) {
     kaikkiAanet.forEach(audio => {
@@ -39,3 +40,19 @@ aaniKolmaNappi.addEventListener("click", () => {
     soitaAani(kolmasAudio);
 });
 
+
+
+function siirraNappi(){
+    nappi.style.transform = "none";
+
+    const maxLeveys = alue.clientWidth - nappi.offsetWidth;
+    const maxKorkeus = alue.clientHeight - nappi.offsetHeight;
+
+    const uusiX = Math.floor(Math.random() * maxLeveys);
+    const uusiY = Math.floor(Math.random() * maxKorkeus);
+
+    nappi.style.left = uusiX + "px";
+    nappi.style.top = uusiY + "px";
+}
+
+nappi.addEventListener("mouseover", siirraNappi);
