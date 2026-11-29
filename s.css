@@ -1,0 +1,39 @@
+h1{
+    text-align: center;
+    font-size: 40px;
+}
+
+.audiot{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.napit {
+  padding: 12px 24px;
+  font-size: 16px;
+  color: white;
+  background-color: #0066ff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  /* Solid bottom shadow creates depth */
+  box-shadow: 0 5px 0 #0044aa; 
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.napit:active {
+  /* Move the button down by 3px */
+  transform: translateY(3px);
+  /* Shrink the shadow by the exact same 3px */
+  box-shadow: 0 2px 0 #0044aa;
+}
+
+
+.volume{
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
